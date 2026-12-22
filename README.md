@@ -1,5 +1,7 @@
 # boxcheck
 
+**Situational awareness for an unfamiliar Linux box:** the first five minutes when you are on call, inheriting a server, or landing on a host during an authorized assessment.
+
 Bash scripts that answer quick questions about a Linux box: what it is, how it's networked, and where its problems are. The end goal is one command that runs every check on a remote host over SSH.
 
 ## What it reports
